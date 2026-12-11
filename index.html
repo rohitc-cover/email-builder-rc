@@ -235,6 +235,17 @@ body.dragging #empty{border-color:var(--ink);background:var(--lime)}
   "signoff",
   "footnote"
  ],
+ "defaultOrder": [
+  "hero",
+  "body",
+  "heading",
+  "benefits",
+  "cta",
+  "signoff",
+  "callout",
+  "trustpilot",
+  "footnote"
+ ],
  "modules": [
   {
    "id": "trustpilot",
@@ -1331,7 +1342,7 @@ function syncUndo() { $('#btnUndo').disabled = !undoStack.length; $('#btnRedo').
 let persistTimer;
 function persist() { clearTimeout(persistTimer); persistTimer = setTimeout(() => { try { localStorage.setItem(LS_EMAIL, snap()); } catch (e) { /* blocked */ } }, 250); }
 function saveCustom() { try { localStorage.setItem(LS_CUSTOM, JSON.stringify(custom)); } catch (e) { toast('Could not save to localStorage'); } }
-function loadStarter() { S.modules = LIB.starter.map(id => newInst(getDef(id))); S.utm = { ...UTM_DEFAULT }; S.subject = ''; S.preheader = ''; UI.selected = null; }
+function loadStarter() { S.modules = (LIB.defaultOrder || LIB.starter).map(id => newInst(getDef(id))); S.utm = { ...UTM_DEFAULT }; S.subject = ''; S.preheader = ''; UI.selected = null; }
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2400); }
 
 /* ============================================================
