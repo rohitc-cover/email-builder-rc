@@ -247,6 +247,21 @@
      "default": "0"
     }
    ]
+  },
+  {
+   "id": "trustpilot_stars",
+   "name": "Trustpilot stars",
+   "group": "Top",
+   "desc": "Green stars and rating",
+   "template": "<tr><td align=\"center\" style=\"padding:24px 16px 0;font-size:14px;line-height:22px\"><span style=\"color:#00B67A;font-size:20px;letter-spacing:2px\">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br><strong>%%rating%%</strong></td></tr>",
+   "slots": [
+    {
+     "name": "rating",
+     "label": "Rating line",
+     "type": "text",
+     "default": "Rated 4.8 on Trustpilot"
+    }
+   ]
   }
  ]
 }

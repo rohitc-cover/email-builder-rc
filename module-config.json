@@ -583,5 +583,18 @@
       "replace": "style=\"width:100%;max-width:600px;margin:0 auto;background:#fff;color:#002B52;"
     }
   ],
-  "_wrapper_note": "Deliberate change to the guide's section 1: centres the whole email at 600px so every block has the same width in SendGrid's wide preview. Update the guide to match, then remove this patch."
+  "_wrapper_note": "Deliberate change to the guide's section 1: centres the whole email at 600px so every block has the same width in SendGrid's wide preview. Update the guide to match, then remove this patch.",
+  "default_order": [
+    "header",
+    "trustpilot_stars",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "7",
+    "2",
+    "10"
+  ]
 }

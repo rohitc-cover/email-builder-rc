@@ -197,10 +197,13 @@ def main():
         "wrapperClose": wclose,
         "groups": groups,
         "starter": starter,
+        "defaultOrder": [by_sec[x]["id"] if x in by_sec else x for x in cfg.get("default_order", cfg["starter"])],
         "modules": modules,
         "appendix": appendix,
         "appendixPatched": wopen + appendix[len(wopen_guide):],
     }
+    ids = {m["id"] for m in modules}
+    assert all(i in ids for i in lib["defaultOrder"]), "default_order names a block that does not exist"
     if footers:
         lib["footers"] = [{k: r[k] for k in ("code", "name", "lang", "reg", "foot")} for r in footers["regions"]]
     assert appendix.startswith(wopen_guide)
