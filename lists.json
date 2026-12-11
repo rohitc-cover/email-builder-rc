@@ -1,0 +1,99 @@
+{
+ "source_file": "RentalCover_UTM_Tracker (1).xlsx",
+ "regions": [
+  {
+   "code": "AU",
+   "landing": "https://rentalcover.com/",
+   "market": "Australia"
+  },
+  {
+   "code": "NZ",
+   "landing": "https://rentalcover.com/",
+   "market": "New Zealand"
+  },
+  {
+   "code": "FR",
+   "landing": "https://rentalcover.com/",
+   "market": "France"
+  },
+  {
+   "code": "US",
+   "landing": "https://rentalcover.com/",
+   "market": "United States"
+  },
+  {
+   "code": "UK",
+   "landing": "https://rentalcover.com/",
+   "market": "United Kingdom"
+  },
+  {
+   "code": "SG",
+   "landing": "https://rentalcover.com/",
+   "market": "Singapore"
+  },
+  {
+   "code": "ES",
+   "landing": "https://rentalcover.com/",
+   "market": "Spain"
+  },
+  {
+   "code": "AG",
+   "landing": "https://rentalcover.com/",
+   "market": "Argentina"
+  },
+  {
+   "code": "PT",
+   "landing": "https://rentalcover.com/",
+   "market": "Portugal"
+  },
+  {
+   "code": "CA",
+   "landing": "https://rentalcover.com/",
+   "market": "Canada"
+  },
+  {
+   "code": "IT",
+   "landing": "https://rentalcover.com/",
+   "market": "Italy"
+  },
+  {
+   "code": "DE",
+   "landing": "https://rentalcover.com/",
+   "market": "Germany"
+  }
+ ],
+ "sources": [
+  "sendgrid",
+  "newsletter",
+  "google",
+  "facebook",
+  "instagram",
+  "partner"
+ ],
+ "mediums": [
+  "email",
+  "cpc",
+  "paid_social",
+  "affiliate",
+  "referral"
+ ],
+ "positions": [
+  "hero-image",
+  "cta-1",
+  "cta-2",
+  "cta-3",
+  "logo",
+  "banner",
+  "text-link",
+  "footer-link",
+  "Footer-Logo"
+ ],
+ "rules": [
+  "utm_source = sender/platform, no region (e.g. sendgrid).",
+  "utm_medium = standard channel: email, cpc, paid_social, affiliate, referral.",
+  "utm_campaign = <promo>-<year>-<region>  (auto-built).",
+  "utm_content = <email-name>_<link-position>  (auto-built).",
+  "Lowercase only; hyphens within a value, underscores between parts; no spaces.",
+  "No PII in UTMs. Don't tag Unsubscribe/Terms/Privacy links, external links (e.g. Trustpilot) or internal rentalcover.com links."
+ ]
+}

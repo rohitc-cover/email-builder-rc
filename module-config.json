@@ -1,0 +1,587 @@
+{
+  "_comment": "Maps guide sections to builder modules. Slots mirror each section's 'What you can change' table. 'value' is the exact text in the guide's code; 'ctx' (optional) is a longer literal containing 'value' exactly once, used to pin down which occurrence; 'count' is how many times ctx appears (default 1). Types: text (edited in place), url, img, alt, plain (panel-only text).",
+  "wrapper_open_section": "1",
+  "wrapper_close_section": "11",
+  "starter": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "groups": [
+    "Top",
+    "Content",
+    "Benefits",
+    "Buttons",
+    "Spacing",
+    "Bottom"
+  ],
+  "sections": {
+    "2": {
+      "id": "trustpilot",
+      "name": "Trustpilot",
+      "group": "Top",
+      "desc": "Rating and trust line",
+      "slots": [
+        {
+          "name": "stars_src",
+          "label": "Stars image",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/df9336e3-925f-4161-9477-7435a6f5661b/562x98.png"
+        },
+        {
+          "name": "stars_alt",
+          "label": "Image description",
+          "type": "alt",
+          "value": "Rated 4.8 out of 5 stars on Trustpilot"
+        },
+        {
+          "name": "rating",
+          "label": "Rating",
+          "type": "text",
+          "ctx": "<strong>Rated 4.8 on <a",
+          "value": "Rated 4.8 on"
+        },
+        {
+          "name": "tp_link",
+          "label": "Trustpilot link",
+          "type": "link",
+          "value": "https://www.trustpilot.com/review/rentalcover.com",
+          "position": "text-link",
+          "tag": false
+        },
+        {
+          "name": "reviews",
+          "label": "Review count",
+          "type": "text",
+          "ctx": "· 25,000+ reviews",
+          "value": "25,000+ reviews"
+        },
+        {
+          "name": "trust_line",
+          "label": "Trust line",
+          "type": "text",
+          "value": "Trusted by more than 10 million customers worldwide"
+        }
+      ]
+    },
+    "3": {
+      "id": "hero",
+      "name": "Hero offer",
+      "group": "Top",
+      "desc": "GIF and button",
+      "slots": [
+        {
+          "name": "gif_link",
+          "label": "GIF link",
+          "type": "link",
+          "ctx": "<a href=\"https://rentalcover.com/en/holiday-season-2026?utm_source=newsletter&utm_medium=email&utm_campaign=15-off-2026-uk&utm_content=newsletter-3_cta-1\" style=\"display:block;text-decoration:none\"><img",
+          "value": "https://rentalcover.com/en/holiday-season-2026?utm_source=newsletter&utm_medium=email&utm_campaign=15-off-2026-uk&utm_content=newsletter-3_cta-1",
+          "position": "hero-image",
+          "tag": true
+        },
+        {
+          "name": "btn_link",
+          "label": "Button link",
+          "type": "link",
+          "ctx": "<a href=\"https://rentalcover.com/en/holiday-season-2026?utm_source=newsletter&utm_medium=email&utm_campaign=15-off-2026-uk&utm_content=newsletter-3_cta-1\" style=\"display:block;padding:16px",
+          "value": "https://rentalcover.com/en/holiday-season-2026?utm_source=newsletter&utm_medium=email&utm_campaign=15-off-2026-uk&utm_content=newsletter-3_cta-1",
+          "position": "cta-1",
+          "tag": true
+        },
+        {
+          "name": "gif_src",
+          "label": "GIF image",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/67fe7a6c-7c1f-4743-b885-ed79663d4a13/1072x536.gif"
+        },
+        {
+          "name": "gif_alt",
+          "label": "GIF description",
+          "type": "alt",
+          "value": "Save an extra 15% off your car hire cover. Offer ends 31 Dec 2026."
+        },
+        {
+          "name": "button_text",
+          "label": "Button text",
+          "type": "text",
+          "ctx": ">Get my savings !</span>",
+          "value": "Get my savings !"
+        }
+      ]
+    },
+    "4": {
+      "id": "body",
+      "name": "Intro + tips",
+      "group": "Content",
+      "desc": "Greeting and 5 tips",
+      "slots": [
+        {
+          "name": "headline",
+          "label": "Headline",
+          "type": "text",
+          "ctx": ">Five things to sort before you fly</h1>",
+          "value": "Five things to sort before you fly"
+        },
+        {
+          "name": "greeting_fallback",
+          "label": "Greeting fallback name",
+          "type": "plain",
+          "ctx": "'default=there'",
+          "value": "there"
+        },
+        {
+          "name": "intro",
+          "label": "Intro line",
+          "type": "text",
+          "value": "Christmas is close. Here&rsquo;s what to sort before you pick up your hire car."
+        },
+        {
+          "name": "tip1",
+          "label": "Tip 1",
+          "type": "text",
+          "value": "Licence ready? Check if you need an International Driving Permit."
+        },
+        {
+          "name": "tip2",
+          "label": "Tip 2",
+          "type": "text",
+          "value": "Bring a card in the main driver&rsquo;s name."
+        },
+        {
+          "name": "tip3",
+          "label": "Tip 3",
+          "type": "text",
+          "value": "Winter tyres or chains included?"
+        },
+        {
+          "name": "tip4",
+          "label": "Tip 4",
+          "type": "text",
+          "value": "Before you drive off, add every driver to the rental agreement"
+        },
+        {
+          "name": "tip5",
+          "label": "Tip 5",
+          "type": "text",
+          "value": "Sort your cover before you go. The rental desk will charge more."
+        }
+      ],
+      "align": [
+        {
+          "name": "align",
+          "label": "Heading",
+          "default": "",
+          "for": [
+            "headline"
+          ],
+          "edits": [
+            {
+              "find": "<h1 style=\"margin:0 0 16px",
+              "repl": "<h1 style=\"%%align%%margin:0 0 16px"
+            }
+          ]
+        },
+        {
+          "name": "align_text",
+          "label": "Hi there and intro",
+          "default": "",
+          "for": [
+            "intro",
+            "greeting_fallback"
+          ],
+          "edits": [
+            {
+              "find": "<p style=\"margin:0 0 16px;font-size:16px;line-height:26px\">Hi ",
+              "repl": "<p style=\"%%align_text%%margin:0 0 16px;font-size:16px;line-height:26px\">Hi "
+            },
+            {
+              "find": "<p style=\"margin:0 0 20px",
+              "repl": "<p style=\"%%align_text%%margin:0 0 20px"
+            }
+          ]
+        },
+        {
+          "name": "align_tips",
+          "label": "The five points (moves the numbers too)",
+          "default": "",
+          "for": [
+            "tip1",
+            "tip2",
+            "tip3",
+            "tip4",
+            "tip5"
+          ],
+          "edits": [
+            {
+              "find": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">",
+              "repl": "<table role=\"presentation\" %%align_tips_tbl%% cellpadding=\"0\" cellspacing=\"0\">"
+            }
+          ],
+          "tbl": "width=\"100%\""
+        }
+      ]
+    },
+    "5": {
+      "id": "heading",
+      "name": "Heading",
+      "group": "Content",
+      "desc": "Two-line title",
+      "slots": [
+        {
+          "name": "line1",
+          "label": "Heading line 1",
+          "type": "text",
+          "ctx": ">Skip the desk upsell<br>",
+          "value": "Skip the desk upsell"
+        },
+        {
+          "name": "line2",
+          "label": "Heading line 2",
+          "type": "text",
+          "ctx": "<br>Cover it for less</h2>",
+          "value": "Cover it for less"
+        }
+      ],
+      "align": {
+        "default": "",
+        "edits": [
+          {
+            "find": "<h2 style=\"margin:0;",
+            "repl": "<h2 style=\"%%align%%margin:0;"
+          }
+        ]
+      }
+    },
+    "6": {
+      "id": "benefits",
+      "name": "Benefits",
+      "group": "Benefits",
+      "alt_group": "benefit-block",
+      "desc": "3 icons in a row",
+      "slots": [
+        {
+          "name": "icon1",
+          "label": "Icon 1",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/c2adfa7c-d01b-44ad-9497-cb20c6fd2ccc/112x112.png"
+        },
+        {
+          "name": "bold1",
+          "label": "Benefit 1 bold line",
+          "type": "text",
+          "ctx": "<strong>Zero excess</strong>",
+          "value": "Zero excess"
+        },
+        {
+          "name": "rest1",
+          "label": "Benefit 1 second line",
+          "type": "text",
+          "ctx": "<br>on your rental car</td>",
+          "value": "on your rental car"
+        },
+        {
+          "name": "icon2",
+          "label": "Icon 2",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/f2c53b0b-86e9-4e8e-9338-b20d3178c232/112x112.png"
+        },
+        {
+          "name": "bold2",
+          "label": "Benefit 2 bold line",
+          "type": "text",
+          "ctx": "<strong>Cancel anytime</strong>",
+          "value": "Cancel anytime"
+        },
+        {
+          "name": "rest2",
+          "label": "Benefit 2 second line",
+          "type": "text",
+          "ctx": "<br>before pick-up</td>",
+          "value": "before pick-up"
+        },
+        {
+          "name": "icon3",
+          "label": "Icon 3",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/3c80e4f5-8465-4767-9e37-47efbb94f5fd/112x112.png"
+        },
+        {
+          "name": "bold3",
+          "label": "Benefit 3 bold line",
+          "type": "text",
+          "ctx": "<strong>Cheaper than</strong>",
+          "value": "Cheaper than"
+        },
+        {
+          "name": "rest3",
+          "label": "Benefit 3 second line",
+          "type": "text",
+          "ctx": "<br>the rental desk</td>",
+          "value": "the rental desk"
+        }
+      ]
+    },
+    "6b": {
+      "id": "benefits_card",
+      "name": "Benefits card",
+      "group": "Benefits",
+      "alt_group": "benefit-block",
+      "alternative": true,
+      "desc": "3 columns and button",
+      "slots": [
+        {
+          "name": "heading",
+          "label": "Heading",
+          "type": "text",
+          "ctx": ">Why Choose RentalCover ?</td>",
+          "value": "Why Choose RentalCover ?"
+        },
+        {
+          "name": "icon1",
+          "label": "Icon 1",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/c2adfa7c-d01b-44ad-9497-cb20c6fd2ccc/112x112.png"
+        },
+        {
+          "name": "bold1",
+          "label": "Benefit 1 bold line",
+          "type": "text",
+          "ctx": "<strong>Zero deductible</strong>",
+          "value": "Zero deductible"
+        },
+        {
+          "name": "rest1",
+          "label": "Benefit 1 second line",
+          "type": "text",
+          "ctx": "<br class=\"br\">on your rental car</div>",
+          "value": "on your rental car"
+        },
+        {
+          "name": "icon2",
+          "label": "Icon 2",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/3d56632a-dd55-4914-aef0-9f7f297114cc/224x224.png"
+        },
+        {
+          "name": "bold2",
+          "label": "Benefit 2 bold line",
+          "type": "text",
+          "ctx": "<strong>Collision damage</strong>",
+          "value": "Collision damage"
+        },
+        {
+          "name": "rest2",
+          "label": "Benefit 2 second line",
+          "type": "text",
+          "ctx": "<br class=\"br\">and theft protection</div>",
+          "value": "and theft protection"
+        },
+        {
+          "name": "icon3",
+          "label": "Icon 3",
+          "type": "img",
+          "value": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/070ba5ec-9fd2-4909-9403-3c280c59cbcc/224x224.png"
+        },
+        {
+          "name": "bold3",
+          "label": "Benefit 3 bold line",
+          "type": "text",
+          "ctx": "<strong>Every driver</strong>",
+          "value": "Every driver"
+        },
+        {
+          "name": "rest3",
+          "label": "Benefit 3 second line",
+          "type": "text",
+          "ctx": "<br class=\"br\">fully covered</div>",
+          "value": "fully covered"
+        },
+        {
+          "name": "button_url",
+          "label": "Button link",
+          "type": "link",
+          "value": "https://rentalcover.com/en-ca?utm_source=newsletter&utm_medium=email&utm_campaign=holiday-3-2026-ca&utm_content=newsletter-3_cta-3",
+          "position": "cta-3",
+          "tag": true
+        },
+        {
+          "name": "button_text",
+          "label": "Button text",
+          "type": "text",
+          "ctx": ">See what’s covered</a>",
+          "value": "See what’s covered"
+        }
+      ]
+    },
+    "7": {
+      "id": "callout",
+      "name": "Callout",
+      "group": "Content",
+      "desc": "Boxed note",
+      "slots": [
+        {
+          "name": "paragraph",
+          "label": "Paragraph",
+          "type": "text",
+          "value": "Protection from RentalCover.com is compatible with major rental car companies, worldwide. This makes us the perfect travel companion wherever you go!"
+        }
+      ],
+      "align": {
+        "default": "",
+        "edits": [
+          {
+            "find": "<td style=\"padding-top:24px;padding-right:18px;",
+            "repl": "<td style=\"%%align%%padding-top:24px;padding-right:18px;"
+          }
+        ]
+      }
+    },
+    "8": {
+      "id": "cta",
+      "name": "Button",
+      "group": "Buttons",
+      "alt_group": "cta-block",
+      "desc": "Button and end date",
+      "slots": [
+        {
+          "name": "button_url",
+          "label": "Button link",
+          "type": "link",
+          "value": "https://rentalcover.com/en/holiday-season-2026?utm_source=newsletter&utm_medium=email&utm_campaign=15-off-2026-uk&utm_content=newsletter-3_cta-2",
+          "position": "cta-2",
+          "tag": true
+        },
+        {
+          "name": "button_text",
+          "label": "Button text",
+          "type": "text",
+          "ctx": ">Get my 15% off</a>",
+          "value": "Get my 15% off"
+        },
+        {
+          "name": "end_date",
+          "label": "End date line",
+          "type": "text",
+          "ctx": "<br>Offer ends 31 Dec 2026</td>",
+          "value": "Offer ends 31 Dec 2026"
+        }
+      ]
+    },
+    "8b": {
+      "id": "cta_headline",
+      "name": "Headline + button",
+      "group": "Buttons",
+      "alt_group": "cta-block",
+      "alternative": true,
+      "desc": "Headline and wide button",
+      "slots": [
+        {
+          "name": "line1",
+          "label": "Headline line 1",
+          "type": "text",
+          "ctx": ">Covered in under 2 minutes.<br>",
+          "value": "Covered in under 2 minutes."
+        },
+        {
+          "name": "line2",
+          "label": "Headline line 2",
+          "type": "text",
+          "ctx": "<br>Cancel anytime before pickup.</td>",
+          "value": "Cancel anytime before pickup."
+        },
+        {
+          "name": "button_url",
+          "label": "Button link",
+          "type": "link",
+          "value": "https://rentalcover.com/en-ca?utm_source=newsletter&utm_medium=email&utm_campaign=holiday-3-2026-ca&utm_content=newsletter-3_cta-2",
+          "position": "cta-2",
+          "tag": true
+        },
+        {
+          "name": "button_text",
+          "label": "Button text",
+          "type": "text",
+          "ctx": ">Get my instant quote</a>",
+          "value": "Get my instant quote"
+        }
+      ],
+      "align": {
+        "default": "text-align:center;",
+        "edits": [
+          {
+            "find": "text-align:center;color:#002B52;mso-line-height-rule:exactly;",
+            "repl": "%%align%%color:#002B52;mso-line-height-rule:exactly;"
+          }
+        ]
+      }
+    },
+    "9": {
+      "id": "signoff",
+      "name": "Sign-off",
+      "group": "Bottom",
+      "desc": "Two lines",
+      "slots": [
+        {
+          "name": "line1",
+          "label": "Line 1",
+          "type": "text",
+          "ctx": "<strong>Safe travels,</strong>",
+          "value": "Safe travels,"
+        },
+        {
+          "name": "line2",
+          "label": "Line 2",
+          "type": "text",
+          "ctx": "<br>The RentalCover Team</td>",
+          "value": "The RentalCover Team"
+        }
+      ],
+      "align": {
+        "default": "",
+        "edits": [
+          {
+            "find": "<td style=\"padding:0 16px 24px;font-size:18px;line-height:30px\">",
+            "repl": "<td style=\"%%align%%padding:0 16px 24px;font-size:18px;line-height:30px\">"
+          }
+        ]
+      }
+    },
+    "10": {
+      "id": "footnote",
+      "name": "Footnote",
+      "group": "Bottom",
+      "requires_asterisk": true,
+      "desc": "Legal text",
+      "slots": [
+        {
+          "name": "footnote",
+          "label": "Footnote text",
+          "type": "text",
+          "value": "*Cost savings from comparison of collision damage protection from RentalCover.com to online quotes for collision and loss damage waivers (incl. taxes and fees) for specific rental car companies in certain geographies. See website for more details."
+        }
+      ],
+      "align": {
+        "default": "text-align:left;",
+        "edits": [
+          {
+            "find": "text-align:left;mso-line-height-rule",
+            "repl": "%%align%%mso-line-height-rule"
+          }
+        ]
+      }
+    }
+  },
+  "wrapper_open_patch": [
+    {
+      "find": "style=\"background:#fff;color:#002B52;",
+      "replace": "style=\"width:100%;max-width:600px;margin:0 auto;background:#fff;color:#002B52;"
+    }
+  ],
+  "_wrapper_note": "Deliberate change to the guide's section 1: centres the whole email at 600px so every block has the same width in SendGrid's wide preview. Update the guide to match, then remove this patch."
+}

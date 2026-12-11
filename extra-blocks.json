@@ -1,0 +1,252 @@
+{
+ "_comment": "Blocks that are not in the build guide. Specs come from 'Email Builder.docx' (header, dividers, footer logo, footer colours) and the footers document (footer wording, see build_footers.py / footers.json). refresh_library.py adds them to the library after the guide's blocks.",
+ "modules": [
+  {
+   "id": "header",
+   "name": "Header image",
+   "group": "Top",
+   "desc": "Logo banner",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#F0F3F8\" style=\"width:100%;background-color:#F0F3F8;\">\n<tr><td align=\"center\" style=\"padding:%%pad%%;font-size:0;line-height:0;\">\n<img src=\"%%img_src%%\" width=\"600\" alt=\"%%img_alt%%\" style=\"display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;\">\n</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "img_src",
+     "label": "Header image",
+     "type": "img",
+     "default": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/11d134a0-e512-41fc-9c66-43a9e0e7db22/1200x160.jpg"
+    },
+    {
+     "name": "img_alt",
+     "label": "Image description",
+     "type": "alt",
+     "default": "RentalCover.com, powered by Cover Genius"
+    },
+    {
+     "name": "pad",
+     "label": "Padding",
+     "type": "pad",
+     "default": "36px 0 0 0"
+    }
+   ]
+  },
+  {
+   "id": "divider_tall",
+   "name": "Grey divider tall",
+   "group": "Spacing",
+   "desc": "32px band, grey",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#F0F3F8\" style=\"width:100%;background-color:#F0F3F8;\">\n<tr><td height=\"%%h%%\" style=\"height:%%h%%px;font-size:0;line-height:0;mso-line-height-rule:exactly;\">&nbsp;</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "h",
+     "label": "Height",
+     "type": "px",
+     "default": "32"
+    }
+   ]
+  },
+  {
+   "id": "divider_short",
+   "name": "Grey divider short",
+   "group": "Spacing",
+   "desc": "16px band, grey",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#F0F3F8\" style=\"width:100%;background-color:#F0F3F8;\">\n<tr><td height=\"%%h%%\" style=\"height:%%h%%px;font-size:0;line-height:0;mso-line-height-rule:exactly;\">&nbsp;</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "h",
+     "label": "Height",
+     "type": "px",
+     "default": "16"
+    }
+   ]
+  },
+  {
+   "id": "footer_logo",
+   "name": "Footer logo",
+   "group": "Bottom",
+   "desc": "Logo with link",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#F0F3F8\" style=\"width:100%;background-color:#F0F3F8;\">\n<tr><td align=\"center\" style=\"padding:%%pad%%;font-size:0;line-height:0;\">\n<a href=\"%%logo_link%%\" target=\"_blank\" style=\"text-decoration:none;\"><img src=\"%%logo_src%%\" width=\"166\" height=\"24\" alt=\"%%logo_alt%%\" style=\"display:block;width:166px;height:24px;border:0;outline:none;text-decoration:none;margin:0 auto;\"></a>\n</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "logo_src",
+     "label": "Logo image",
+     "type": "img",
+     "default": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/dd37cd07-560f-49b9-bbb1-b966d1fa5c18/456x66.png"
+    },
+    {
+     "name": "logo_alt",
+     "label": "Image description",
+     "type": "alt",
+     "default": "RentalCover.com"
+    },
+    {
+     "name": "logo_link",
+     "label": "Logo link",
+     "type": "link",
+     "default": "https://rentalcover.com/",
+     "landing": "https://rentalcover.com/",
+     "position": "Footer-Logo",
+     "tag": true
+    },
+    {
+     "name": "pad",
+     "label": "Padding",
+     "type": "pad",
+     "default": "20px 24px 0 24px"
+    }
+   ]
+  },
+  {
+   "id": "footer",
+   "name": "Footer",
+   "group": "Bottom",
+   "desc": "Legal wording and links, by region",
+   "template": "<tr><td>\n<!--[if mso]><style>table,td,a{font-family:Arial,sans-serif!important}</style><![endif]-->\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#F0F3F8\" style=\"width:100%;background-color:#F0F3F8;\">\n<tr><td align=\"center\" style=\"padding:%%pad%%;font-family:'Murecho',Arial,sans-serif;font-size:12px;line-height:25px;color:#3C5F80;%%align%%mso-line-height-rule:exactly;\">%%reg%%<br><br>%%foot%%</td></tr>\n</table>\n</td></tr>",
+   "regional": true,
+   "slots": [
+    {
+     "name": "region",
+     "label": "Region",
+     "type": "region",
+     "default": "UK"
+    },
+    {
+     "name": "pad",
+     "label": "Padding",
+     "type": "pad",
+     "default": "20px"
+    },
+    {
+     "name": "align",
+     "label": "Text align",
+     "type": "align",
+     "default": "text-align:center;"
+    }
+   ]
+  },
+  {
+   "id": "travelcover",
+   "name": "TravelCover promo",
+   "group": "Content",
+   "desc": "Cross-sell card with button",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background-color:#F0F4F9;\">\n  <tr>\n    <td align=\"center\">\n      <!--[if mso]><table role=\"presentation\" width=\"600\" align=\"center\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td><![endif]-->\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px; margin:0 auto;\">\n        <tr>\n          <td align=\"center\" bgcolor=\"#FDE7B5\" class=\"tc-pad\" style=\"border-radius:20px; padding:%%pad%%; background-color:#FDE7B5; background-image:linear-gradient(135deg, #FDFCEB 0%, #FBF3CF 30%, #FDE4B0 65%, #FDD59A 90%, #FBAF85 100%);\">\n\n            <!-- Logo: replace src with hosted PNG (2x, ~560px wide) -->\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" align=\"center\">\n              <tr>\n                <td align=\"center\" style=\"padding:0 0 28px 0;\">\n                  <a href=\"%%logo_link%%\" target=\"_blank\" style=\"text-decoration:none;\">\n                    <img src=\"%%logo_src%%\" alt=\"%%logo_alt%%\" width=\"180\" class=\"tc-logo\" style=\"display:block; width:180px; max-width:100%; height:auto; border:0; outline:none; text-decoration:none;\">\n                  </a>\n                </td>\n              </tr>\n            </table>\n\n            <!-- Headline -->\n            <h1 class=\"tc-headline\" style=\"margin:0 0 8px 0; padding:0; font-family:'Murecho','Segoe UI',Helvetica,Arial,sans-serif; font-size:22px; line-height:32px; font-weight:700; color:#2D2D2D; %%align%%\">\n              %%headline%%\n            </h1>\n\n            <!-- Body -->\n            <p class=\"tc-body\" style=\"margin:0 0 24px 0; padding:0; font-family:'Murecho','Segoe UI',Helvetica,Arial,sans-serif; font-size:16px; line-height:24px; font-weight:400; color:#2D2D2D; %%align%%\">\n              %%body%%\n            </p>\n\n            <!-- Bulletproof button -->\n            <table role=\"presentation\" class=\"tc-btn-tbl\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" align=\"center\">\n              <tr>\n                <td align=\"center\">\n                  <!--[if mso]>\n                  <v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"%%btn_link%%\" style=\"height:48px; v-text-anchor:middle; width:246px;\" arcsize=\"50%\" stroke=\"f\" fillcolor=\"#CDF35E\">\n                    <w:anchorlock/>\n                    <center style=\"color:#2D2D2D; font-family:Arial, sans-serif; font-size:18px; font-weight:bold;\">%%btn_text%%</center>\n                  </v:roundrect>\n                  <![endif]-->\n                  <!--[if !mso]><!-->\n                  <a href=\"%%btn_link%%\" target=\"_blank\" class=\"tc-btn\" style=\"display:inline-block; background-color:#CDF35E; color:#2D2D2D; font-family:'Murecho','Segoe UI',Helvetica,Arial,sans-serif; font-size:18px; line-height:20px; font-weight:700; text-align:center; text-decoration:none; padding:14px 48px; border-radius:48px; mso-hide:all;\">\n                    %%btn_text%%\n                  </a>\n                  <!--<![endif]-->\n                </td>\n              </tr>\n            </table>\n\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]></td></tr></table><![endif]-->\n    </td>\n  </tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "logo_src",
+     "label": "Logo image",
+     "type": "img",
+     "default": "https://cdn.mcauto-images-production.sendgrid.net/4f987e2f7b1b8b1f/290117bc-1ee1-484e-b832-c4ddc024289c/357x53.png"
+    },
+    {
+     "name": "logo_alt",
+     "label": "Image description",
+     "type": "alt",
+     "default": "TravelCover.com – Powered by Cover Genius"
+    },
+    {
+     "name": "headline",
+     "label": "Headline",
+     "type": "text",
+     "default": "Heading overseas? Cover the whole trip."
+    },
+    {
+     "name": "body",
+     "label": "Body",
+     "type": "text",
+     "default": "Your car's sorted. Protect the rest of your holiday with TravelCover."
+    },
+    {
+     "name": "btn_text",
+     "label": "Button text",
+     "type": "text",
+     "default": "Get an instant quote"
+    },
+    {
+     "name": "logo_link",
+     "label": "Logo link",
+     "type": "link",
+     "default": "https://www.travelcover.com/",
+     "landing": "https://www.travelcover.com/",
+     "position": "logo",
+     "tag": false
+    },
+    {
+     "name": "btn_link",
+     "label": "Button link",
+     "type": "link",
+     "default": "https://www.travelcover.com/",
+     "landing": "https://www.travelcover.com/",
+     "position": "cta-3",
+     "tag": false
+    },
+    {
+     "name": "pad",
+     "label": "Padding",
+     "type": "pad",
+     "default": "32px 32px 32px 32px"
+    },
+    {
+     "name": "align",
+     "label": "Text align",
+     "type": "align",
+     "default": "text-align:center;"
+    }
+   ]
+  },
+  {
+   "id": "divider_white_tall",
+   "name": "White divider tall",
+   "group": "Spacing",
+   "desc": "32px band, white",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#FFFFFF\" style=\"width:100%;background-color:#FFFFFF;\">\n<tr><td height=\"%%h%%\" style=\"height:%%h%%px;font-size:0;line-height:0;mso-line-height-rule:exactly;\">&nbsp;</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "h",
+     "label": "Height",
+     "type": "px",
+     "default": "32"
+    }
+   ]
+  },
+  {
+   "id": "divider_white_short",
+   "name": "White divider short",
+   "group": "Spacing",
+   "desc": "16px band, white",
+   "template": "<tr><td>\n<table role=\"presentation\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#FFFFFF\" style=\"width:100%;background-color:#FFFFFF;\">\n<tr><td height=\"%%h%%\" style=\"height:%%h%%px;font-size:0;line-height:0;mso-line-height-rule:exactly;\">&nbsp;</td></tr>\n</table>\n</td></tr>",
+   "slots": [
+    {
+     "name": "h",
+     "label": "Height",
+     "type": "px",
+     "default": "16"
+    }
+   ]
+  },
+  {
+   "id": "image_wide",
+   "name": "Image 1200×560",
+   "group": "Content",
+   "desc": "Placeholder, swap the image",
+   "template": "<tr><td style=\"padding:%%pad%%;font-size:0;line-height:0;\">\n<img src=\"%%img_src%%\" width=\"600\" alt=\"%%img_alt%%\" style=\"display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;\">\n</td></tr>",
+   "slots": [
+    {
+     "name": "img_src",
+     "label": "Image (1200×560)",
+     "type": "img",
+     "default": "https://placehold.co/1200x560/F0F3F8/5B6678?text=1200x560+image"
+    },
+    {
+     "name": "img_alt",
+     "label": "Image description",
+     "type": "alt",
+     "default": ""
+    },
+    {
+     "name": "pad",
+     "label": "Padding",
+     "type": "pad",
+     "default": "0"
+    }
+   ]
+  }
+ ]
+}
